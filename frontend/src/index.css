@@ -1,0 +1,137 @@
+@import 'leaflet/dist/leaflet.css';
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0b0c10;
+  color: #c5c6c7;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  overflow: hidden;
+}
+
+#root {
+  width: 100vw;
+  height: 100vh;
+}
+
+.map-container {
+  width: 100%;
+  height: 100%;
+}
+
+.ui-overlay {
+  position: absolute;
+  top: 30px;
+  left: 30px;
+  z-index: 1000;
+  pointer-events: none;
+  background: rgba(11, 12, 16, 0.5); /* Lighter background for better glass effect */
+  padding: 25px;
+  border-radius: 16px;
+  border: 1px solid rgba(102, 252, 241, 0.2);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  max-height: calc(100vh - 100px);
+  width: 360px;
+  display: flex;
+  flex-direction: column;
+}
+
+.scrollable-incidents {
+  pointer-events: auto;
+  max-height: 250px;
+  overflow-y: auto;
+  margin-top: 15px;
+  padding-right: 5px;
+}
+
+/* Custom scrollbar for webkit */
+.scrollable-incidents::-webkit-scrollbar {
+  width: 6px;
+}
+.scrollable-incidents::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 3px;
+}
+.scrollable-incidents::-webkit-scrollbar-thumb {
+  background: rgba(102, 252, 241, 0.4);
+  border-radius: 3px;
+}
+.scrollable-incidents::-webkit-scrollbar-thumb:hover {
+  background: rgba(102, 252, 241, 0.8);
+}
+
+.ui-overlay input,
+.ui-overlay select {
+  pointer-events: auto;
+  background: rgba(255, 255, 255, 0.1);
+  color: #66fcf1;
+  border: 1px solid rgba(69, 162, 158, 0.5);
+  padding: 5px;
+  border-radius: 4px;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 800;
+  color: #66fcf1;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  text-shadow: 0 0 15px rgba(102, 252, 241, 0.6);
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  font-size: 16px;
+  font-weight: 400;
+  color: #45a29e;
+  letter-spacing: 1px;
+}
+
+.status {
+  margin-top: 15px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  padding: 8px 12px;
+  border-radius: 4px;
+  display: inline-block;
+  background: rgba(11, 12, 16, 0.8);
+  border: 1px solid rgba(69, 162, 158, 0.3);
+}
+
+.action-button {
+  margin-top: 20px;
+  padding: 12px 24px;
+  background: #66fcf1;
+  color: #0b0c10;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 14px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  pointer-events: auto;
+  box-shadow: 0 0 15px rgba(102, 252, 241, 0.4);
+  transition: all 0.2s ease-in-out;
+}
+
+.action-button:hover {
+  background: #45a29e;
+  transform: scale(1.05);
+}
+
+.action-button:active {
+  transform: scale(0.95);
+}
+
+/* Dark mode overrides for Leaflet */
+.leaflet-container {
+  background: #0b0c10 !important;
+}
+
+/* Invert map tiles to create a beautiful dark mode */
+.dark-tiles {
+  filter: brightness(0.6) invert(1) contrast(3) hue-rotate(200deg) saturate(0.3) brightness(0.7);
+}

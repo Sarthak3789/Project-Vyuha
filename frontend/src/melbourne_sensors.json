@@ -1,0 +1,482 @@
+[
+  {
+    "id": 5,
+    "name": "Princes Bridge",
+    "lat": -37.81874249,
+    "lon": 144.96787656
+  },
+  {
+    "id": 9,
+    "name": "Southern Cross Station",
+    "lat": -37.81982992,
+    "lon": 144.95102555
+  },
+  {
+    "id": 12,
+    "name": "New Quay",
+    "lat": -37.81457988,
+    "lon": 144.94292398
+  },
+  {
+    "id": 14,
+    "name": "Sandridge Bridge",
+    "lat": -37.82011242,
+    "lon": 144.96291897
+  },
+  {
+    "id": 18,
+    "name": "Collins Place (North)",
+    "lat": -37.81344862,
+    "lon": 144.97305353
+  },
+  {
+    "id": 41,
+    "name": "Flinders La-Swanston St (West)",
+    "lat": -37.81668634,
+    "lon": 144.96689733
+  },
+  {
+    "id": 44,
+    "name": "Tin Alley-Swanston St (West)",
+    "lat": -37.79698741,
+    "lon": 144.96441306
+  },
+  {
+    "id": 46,
+    "name": "Pelham St (South)",
+    "lat": -37.80240719,
+    "lon": 144.9615673
+  },
+  {
+    "id": 47,
+    "name": "Melbourne Central-Elizabeth St (East)",
+    "lat": -37.81258467,
+    "lon": 144.9625775
+  },
+  {
+    "id": 48,
+    "name": "QVM-Queen St (East)",
+    "lat": -37.80631581,
+    "lon": 144.95866697
+  },
+  {
+    "id": 50,
+    "name": "Faraday St-Lygon St (West)",
+    "lat": -37.79808192,
+    "lon": 144.96721013
+  },
+  {
+    "id": 53,
+    "name": "Collins Street (North)",
+    "lat": -37.81564191,
+    "lon": 144.965499
+  },
+  {
+    "id": 54,
+    "name": "Lincoln-Swanston (West)",
+    "lat": -37.804024,
+    "lon": 144.96308399
+  },
+  {
+    "id": 69,
+    "name": "Flinders Ln -Degraves St (Crossing)",
+    "lat": -37.81687226,
+    "lon": 144.96559144
+  },
+  {
+    "id": 86,
+    "name": "Queensberry St - Errol St (South)",
+    "lat": -37.80309992,
+    "lon": 144.94908064
+  },
+  {
+    "id": 89,
+    "name": "City Library",
+    "lat": -37.81685964,
+    "lon": 144.96586575
+  },
+  {
+    "id": 90,
+    "name": "Boyd Community Hub- Library",
+    "lat": -37.82556207,
+    "lon": 144.96115421
+  },
+  {
+    "id": 96,
+    "name": "Fitzroy Garden Visitor Centre Internal",
+    "lat": -37.81499687,
+    "lon": 144.97925064
+  },
+  {
+    "id": 108,
+    "name": "William St - Little Lonsdale St (West)",
+    "lat": -37.81295822,
+    "lon": 144.95678789
+  },
+  {
+    "id": 117,
+    "name": "114 Flinders Street Car Park Footpath",
+    "lat": -37.81629332,
+    "lon": 144.97090877
+  },
+  {
+    "id": 123,
+    "name": "Birrarung Marr East - Batman Ave Bridge Entry",
+    "lat": -37.81753741,
+    "lon": 144.97329734
+  },
+  {
+    "id": 133,
+    "name": "I-Hub Southern Cross Station - Lonsdale Street Entrance - South",
+    "lat": -37.81531435,
+    "lon": 144.95227769
+  },
+  {
+    "id": 139,
+    "name": "COM Pole 1647 - Sandridge Bridge Signal Box",
+    "lat": -37.81959923,
+    "lon": 144.9632832
+  },
+  {
+    "id": 142,
+    "name": "COM Pole 1584 - Hammer Hall Entrance",
+    "lat": -37.81970749,
+    "lon": 144.96795734
+  },
+  {
+    "id": 146,
+    "name": "narrm ngarrgu Library - Level 1 - Lift 3",
+    "lat": -37.80766922,
+    "lon": 144.95840594
+  },
+  {
+    "id": 155,
+    "name": "narrm ngarrgu Library - Level 3 Children's Library Door 2",
+    "lat": -37.80783201,
+    "lon": 144.95845043
+  },
+  {
+    "id": 161,
+    "name": "Birrarung Marr - COM - Pole 1109",
+    "lat": -37.81851276,
+    "lon": 144.97131336
+  },
+  {
+    "id": 165,
+    "name": "475 Spencer Street",
+    "lat": -37.80953359,
+    "lon": 144.94939004
+  },
+  {
+    "id": 181,
+    "name": "368 Elizabeth Street",
+    "lat": -37.81009465,
+    "lon": 144.96143149
+  },
+  {
+    "id": 188,
+    "name": "RMIT Building 51 - 80-92 Victoria Street",
+    "lat": -37.80663222,
+    "lon": 144.96456557
+  },
+  {
+    "id": 210,
+    "name": "Docklands Waterfront City Waterside",
+    "lat": -37.8157484,
+    "lon": 144.93978108
+  },
+  {
+    "id": 3,
+    "name": "Melbourne Central",
+    "lat": -37.81101524,
+    "lon": 144.96429485
+  },
+  {
+    "id": 19,
+    "name": "Chinatown-Swanston St (North)",
+    "lat": -37.81237202,
+    "lon": 144.96550671
+  },
+  {
+    "id": 20,
+    "name": "Chinatown-Lt Bourke St (South)",
+    "lat": -37.81172914,
+    "lon": 144.9682466
+  },
+  {
+    "id": 27,
+    "name": "QV Market-Peel St",
+    "lat": -37.80606888,
+    "lon": 144.95644692
+  },
+  {
+    "id": 43,
+    "name": "Monash Rd-Swanston St (West)",
+    "lat": -37.79844526,
+    "lon": 144.96411782
+  },
+  {
+    "id": 51,
+    "name": "QVM-Franklin St (North)",
+    "lat": -37.80841815,
+    "lon": 144.95906316
+  },
+  {
+    "id": 52,
+    "name": "Elizabeth St-Lonsdale St (South)",
+    "lat": -37.81252157,
+    "lon": 144.9619401
+  },
+  {
+    "id": 56,
+    "name": "Lonsdale St - Elizabeth St (North)",
+    "lat": -37.81234775,
+    "lon": 144.96153311
+  },
+  {
+    "id": 68,
+    "name": "Flinders Ln -Degraves St (North)",
+    "lat": -37.8168479,
+    "lon": 144.96559789
+  },
+  {
+    "id": 72,
+    "name": "Flinders St- ACMI",
+    "lat": -37.81726338,
+    "lon": 144.96872809
+  },
+  {
+    "id": 81,
+    "name": "Boyd Commuinty - Front door",
+    "lat": -37.82579138,
+    "lon": 144.96084343
+  },
+  {
+    "id": 82,
+    "name": "512 Elizabeth Street",
+    "lat": -37.80667227,
+    "lon": 144.96005554
+  },
+  {
+    "id": 85,
+    "name": "Macaulay Rd (North)",
+    "lat": -37.79432415,
+    "lon": 144.92973378
+  },
+  {
+    "id": 93,
+    "name": "East Melbourne Library",
+    "lat": -37.81498411,
+    "lon": 144.98638807
+  },
+  {
+    "id": 105,
+    "name": "Kathleen Syme Library Lib",
+    "lat": -37.79861828,
+    "lon": 144.9652825
+  },
+  {
+    "id": 116,
+    "name": "Fitzroy Garden Visitor Centre Cafe Verandah",
+    "lat": -37.81493732,
+    "lon": 144.97932442
+  },
+  {
+    "id": 132,
+    "name": "I-Hub Corner of King Street and Latrobe Street (317-335 King)",
+    "lat": -37.81267639,
+    "lon": 144.95386444
+  },
+  {
+    "id": 136,
+    "name": "COM Pole 1120 - Towards the City, Near Federation Square Bridge",
+    "lat": -37.8184141,
+    "lon": 144.97357915
+  },
+  {
+    "id": 140,
+    "name": "COM Pole 2837 - Boyd Park",
+    "lat": -37.82590962,
+    "lon": 144.96185972
+  },
+  {
+    "id": 144,
+    "name": "narrm ngarrgu Library - Level 1 - Lift 1",
+    "lat": -37.80760657,
+    "lon": 144.95862847
+  },
+  {
+    "id": 150,
+    "name": "narrm ngarrgu Library - Level 1 Main Stairs B",
+    "lat": -37.80791198,
+    "lon": 144.95820087
+  },
+  {
+    "id": 151,
+    "name": "narrm ngarrgu Library - Level 2 - Collections Stairs A",
+    "lat": -37.80771581,
+    "lon": 144.9586238
+  },
+  {
+    "id": 154,
+    "name": "narrm ngarrgu Library - Level 3 Children's Library Door 1",
+    "lat": -37.80778437,
+    "lon": 144.95862772
+  },
+  {
+    "id": 160,
+    "name": "City Baths, 420 Swanston Street - Main Entry",
+    "lat": -37.80699526,
+    "lon": 144.96306214
+  },
+  {
+    "id": 1,
+    "name": "Bourke Street Mall (North)",
+    "lat": -37.81349441,
+    "lon": 144.96515323
+  },
+  {
+    "id": 4,
+    "name": "Town Hall (West)",
+    "lat": -37.81487988,
+    "lon": 144.9660878
+  },
+  {
+    "id": 6,
+    "name": "Flinders Underpass - Myki Barriers",
+    "lat": -37.81907439,
+    "lon": 144.96557866
+  },
+  {
+    "id": 10,
+    "name": "Victoria Point",
+    "lat": -37.81876474,
+    "lon": 144.94710545
+  },
+  {
+    "id": 17,
+    "name": "Collins Place (South)",
+    "lat": -37.81362543,
+    "lon": 144.97323591
+  },
+  {
+    "id": 31,
+    "name": "Lygon St (West)",
+    "lat": -37.80169681,
+    "lon": 144.96658911
+  },
+  {
+    "id": 58,
+    "name": "Bourke St - Spencer St (North)",
+    "lat": -37.81686075,
+    "lon": 144.95358075
+  },
+  {
+    "id": 61,
+    "name": "RMIT Building 14",
+    "lat": -37.80767455,
+    "lon": 144.96309114
+  },
+  {
+    "id": 62,
+    "name": "La Trobe St (North)",
+    "lat": -37.80996494,
+    "lon": 144.96216521
+  },
+  {
+    "id": 75,
+    "name": "Spring St- Flinders st (West)",
+    "lat": -37.81515276,
+    "lon": 144.97467661
+  },
+  {
+    "id": 77,
+    "name": "Harbour Esplanade (West) - Pedestrian path",
+    "lat": -37.81441438,
+    "lon": 144.94433026
+  },
+  {
+    "id": 80,
+    "name": "Boyd Commuinty - Rear door",
+    "lat": -37.8254567,
+    "lon": 144.96131206
+  },
+  {
+    "id": 83,
+    "name": "510 Elizabeth Street",
+    "lat": -37.8067319,
+    "lon": 144.96005113
+  },
+  {
+    "id": 84,
+    "name": "Elizabeth St - Flinders St (East) - New footpath",
+    "lat": -37.81798049,
+    "lon": 144.96503383
+  },
+  {
+    "id": 87,
+    "name": "Errol St (West)",
+    "lat": -37.80454949,
+    "lon": 144.94921863
+  },
+  {
+    "id": 94,
+    "name": "Fitzroy Garden- The Conservatory",
+    "lat": -37.81424531,
+    "lon": 144.97851861
+  },
+  {
+    "id": 102,
+    "name": "North Melbourne Library",
+    "lat": -37.80340543,
+    "lon": 144.94977011
+  },
+  {
+    "id": 103,
+    "name": "Kensington Town Hall",
+    "lat": -37.7893527,
+    "lon": 144.9286055
+  },
+  {
+    "id": 107,
+    "name": "Royal Mint 280 William St",
+    "lat": -37.81246271,
+    "lon": 144.95690188
+  },
+  {
+    "id": 109,
+    "name": "La Trobe St- William St (South)",
+    "lat": -37.81193681,
+    "lon": 144.95621105
+  },
+  {
+    "id": 124,
+    "name": "Birrarung Marr East - Batman Ave Bridge Entry",
+    "lat": -37.81757416,
+    "lon": 144.97329934
+  },
+  {
+    "id": 135,
+    "name": "I-Hub Southern Cross Station - Bourke Street Entrance - South",
+    "lat": -37.8172861,
+    "lon": 144.95319102
+  },
+  {
+    "id": 137,
+    "name": "COM Pole 2353 - Towards the city, NAB Building",
+    "lat": -37.81894815,
+    "lon": 144.94612292
+  },
+  {
+    "id": 138,
+    "name": "COM Pole 1671 - Enterprize Park, Queens Bridge",
+    "lat": -37.81996544,
+    "lon": 144.95981454
+  },
+  {
+    "id": 141,
+    "name": "Awning of Nationwide Parking 474 Flinders Street",
+    "lat": -37.81997273,
+    "lon": 144.95834911
+  }
+]

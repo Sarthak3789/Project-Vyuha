@@ -1,0 +1,28 @@
+# Node
+node_modules/
+dist/
+npm-debug.log
+yarn-error.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+
+# Databases
+*.sqlite3
+*.db
+vyuha_postgis_data/
+
+# IDEs
+.vscode/
+.idea/
